@@ -1,0 +1,55 @@
+services:
+  postgres:
+    image: postgres:16
+    container_name: postgres
+    environment:
+      POSTGRES_DB: myform1
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: dspace
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+
+  myformapi:
+    image: mdsartazali/myformapi
+    container_name: myformapi
+    depends_on:
+      - postgres
+    ports:
+      - "8085:8081"
+    environment:
+      SPRING_DATASOURCE_URL: jdbc:postgresql://postgres:5432/myform1
+      SPRING_DATASOURCE_USERNAME: postgres
+      SPRING_DATASOURCE_PASSWORD: dspace
+    expose:
+      - "8081"
+
+  frontend:
+    image: myprofilef
+    container_name: myprofilef
+    depends_on:
+      - myformapi
+    ports:
+      - "4300:80"
+
+  prometheus:
+    image: prom/prometheus
+    container_name: prometheus
+    volumes:
+      - ./prometheus:/etc/prometheus/
+    ports:
+      - "9090:9090"
+    depends_on:
+      - myformapi
+
+  grafana:
+    image: grafana/grafana
+    container_name: grafana
+    ports:
+      - "3000:3000"
+    depends_on:
+      - prometheus
+
+volumes:
+  pgdata:

@@ -1,0 +1,8 @@
+target
+.git
+log
+logs
+*.log
+.env
+.env.*
+uploads

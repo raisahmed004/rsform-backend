@@ -1,0 +1,216 @@
+2026-02-05 12:36:01 INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.3.Final
+2026-02-05 12:36:01 INFO  com.example.demo.RsformApplication - Starting RsformApplication using Java 21.0.4 with PID 14972 (D:\zsr3\RsformApi\target\classes started by ali_s in D:\zsr3\RsformApi)
+2026-02-05 12:36:01 INFO  com.example.demo.RsformApplication - No active profile set, falling back to 1 default profile: "default"
+2026-02-05 12:36:01 INFO  o.s.b.d.restart.ChangeableUrls - The Class-Path manifest attribute in C:\Users\ali_s\.m2\repository\org\glassfish\jaxb\jaxb-runtime\2.3.1\jaxb-runtime-2.3.1.jar referenced one or more files that do not exist: file:/C:/Users/ali_s/.m2/repository/org/glassfish/jaxb/jaxb-runtime/2.3.1/jaxb-api-2.3.1.jar,file:/C:/Users/ali_s/.m2/repository/org/glassfish/jaxb/jaxb-runtime/2.3.1/txw2-2.3.1.jar,file:/C:/Users/ali_s/.m2/repository/org/glassfish/jaxb/jaxb-runtime/2.3.1/istack-commons-runtime-3.0.7.jar,file:/C:/Users/ali_s/.m2/repository/org/glassfish/jaxb/jaxb-runtime/2.3.1/stax-ex-1.8.jar,file:/C:/Users/ali_s/.m2/repository/org/glassfish/jaxb/jaxb-runtime/2.3.1/FastInfoset-1.2.15.jar,file:/C:/Users/ali_s/.m2/repository/org/glassfish/jaxb/jaxb-runtime/2.3.1/javax.activation-api-1.2.0.jar
+2026-02-05 12:36:01 INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-02-05 12:36:01 INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-02-05 12:36:11 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-02-05 12:36:11 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 185 ms. Found 10 JPA repository interfaces.
+2026-02-05 12:36:15 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8081 (http)
+2026-02-05 12:36:15 INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8081"]
+2026-02-05 12:36:15 INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-02-05 12:36:15 INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.44]
+2026-02-05 12:36:15 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-02-05 12:36:15 INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 14050 ms
+2026-02-05 12:36:17 INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-02-05 12:36:19 INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.6.26.Final
+2026-02-05 12:36:22 INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-02-05 12:36:25 INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-02-05 12:36:25 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-02-05 12:36:26 INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@c7c3f7e
+2026-02-05 12:36:26 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-02-05 12:36:28 INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 14.19
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-02-05 12:36:33 INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-02-05 12:36:35 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-02-05 12:36:37 DEBUG o.s.w.f.ServerHttpObservationFilter - Filter 'webMvcObservationFilter' configured for use
+2026-02-05 12:36:38 INFO  o.s.s.c.a.a.c.InitializeAuthenticationProviderBeanManagerConfigurer$InitializeAuthenticationProviderManagerConfigurer - Global AuthenticationManager configured with AuthenticationProvider bean with name authenticationProvider
+2026-02-05 12:36:38 WARN  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+2026-02-05 12:36:38 WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-02-05 12:36:39 DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - 16 mappings in 'requestMappingHandlerMapping'
+2026-02-05 12:36:39 DEBUG o.s.w.s.h.SimpleUrlHandlerMapping - Patterns [/webjars/**, /**, /uploads/**] in 'resourceHandlerMapping'
+2026-02-05 12:36:40 WARN  o.s.s.c.a.w.c.AuthorizeHttpRequestsConfigurer$AuthorizationManagerRequestMatcherRegistry - One of the patterns in [/api/auth/signup, /api/auth/signup1, /api/auth/login, /api/auth/users, /api/auth/users/**, /api/auth/qualification, /api/auth/technologies, api/auth/experience, /api/users/verify-email, /api/users/send-email, /api/auth/send-otp, /api/auth/verify-otp, api/users/signup, /api/auth/google, /uploads/**, /api/auth/registration, /api/auth/developertype] is missing a leading slash. This is discouraged; please include the leading slash in all your request matcher patterns. In future versions of Spring Security, leaving out the leading slash will result in an exception.
+2026-02-05 12:36:40 DEBUG o.s.w.s.m.m.a.RequestMappingHandlerAdapter - ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 1 RequestBodyAdvice, 1 ResponseBodyAdvice
+2026-02-05 12:36:40 DEBUG o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - ControllerAdvice beans: 0 @ExceptionHandler, 1 ResponseBodyAdvice
+2026-02-05 12:36:42 INFO  o.s.b.d.a.OptionalLiveReloadServer - LiveReload server is running on port 35729
+2026-02-05 12:36:43 INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8081"]
+2026-02-05 12:36:43 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8081 (http) with context path '/'
+2026-02-05 12:36:44 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8082 (http)
+2026-02-05 12:36:44 INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8082"]
+2026-02-05 12:36:44 INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-02-05 12:36:44 INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.44]
+2026-02-05 12:36:44 INFO  o.a.c.c.C.[Tomcat-1].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-02-05 12:36:44 INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 740 ms
+2026-02-05 12:36:44 INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 14 endpoints beneath base path '/actuator'
+2026-02-05 12:36:44 DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - 1 mappings in 'requestMappingHandlerMapping'
+2026-02-05 12:36:44 DEBUG o.s.w.s.h.SimpleUrlHandlerMapping - Patterns [/webjars/**, /**, /uploads/**] in 'resourceHandlerMapping'
+2026-02-05 12:36:44 DEBUG o.s.w.s.m.m.a.RequestMappingHandlerAdapter - ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 1 RequestBodyAdvice, 1 ResponseBodyAdvice
+2026-02-05 12:36:44 INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8082"]
+2026-02-05 12:36:44 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8082 (http) with context path '/'
+2026-02-05 12:36:44 INFO  com.example.demo.RsformApplication - Started RsformApplication in 46.091 seconds (process running for 52.19)
+2026-02-05 12:36:46 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-02-05 12:36:46 INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-02-05 12:36:46 DEBUG o.s.web.servlet.DispatcherServlet - Detected StandardServletMultipartResolver
+2026-02-05 12:36:46 DEBUG o.s.web.servlet.DispatcherServlet - Detected AcceptHeaderLocaleResolver
+2026-02-05 12:36:46 DEBUG o.s.web.servlet.DispatcherServlet - Detected FixedThemeResolver
+2026-02-05 12:36:46 DEBUG o.s.web.servlet.DispatcherServlet - Detected org.springframework.web.servlet.view.DefaultRequestToViewNameTranslator@5b323913
+2026-02-05 12:36:46 DEBUG o.s.web.servlet.DispatcherServlet - Detected org.springframework.web.servlet.support.SessionFlashMapManager@428dc376
+2026-02-05 12:36:46 DEBUG o.s.web.servlet.DispatcherServlet - enableLoggingRequestDetails='false': request parameters and headers will be masked to prevent unsafe logging of potentially sensitive data
+2026-02-05 12:36:46 INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 2 ms
+2026-02-05 12:47:05 DEBUG o.s.web.servlet.DispatcherServlet - POST "/api/auth/login", parameters={}
+2026-02-05 12:47:05 DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to com.example.demo.controller.AuthController#login(LoginRequest)
+2026-02-05 12:47:05 DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Read "application/json;charset=UTF-8" to [com.example.demo.dto.LoginRequest@3a133e36]
+2026-02-05 12:47:07 INFO  c.e.demo.controller.AuthController - Login attempt for email: mdsartazali03@gmail.com
+2026-02-05 12:47:07 INFO  c.e.demo.controller.AuthController - Login successful for email: mdsartazali03@gmail.com
+2026-02-05 12:47:07 DEBUG o.s.w.s.m.m.a.HttpEntityMethodProcessor - Using 'application/json', given [application/json, text/plain, */*] and supported [application/json, application/*+json, application/xml;charset=UTF-8, text/xml;charset=UTF-8, application/*+xml;charset=UTF-8]
+2026-02-05 12:47:07 DEBUG o.s.w.s.m.m.a.HttpEntityMethodProcessor - Writing [com.example.demo.dto.AuthResponse@48878f80]
+2026-02-05 12:47:07 DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2026-02-05 12:47:07 DEBUG o.s.web.servlet.DispatcherServlet - GET "/api/auth/users", parameters={}
+2026-02-05 12:47:07 DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to com.example.demo.controller.AuthController#getAllUsers()
+2026-02-05 12:47:07 DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'application/json', given [application/json, text/plain, */*] and supported [application/json, application/*+json, application/xml;charset=UTF-8, text/xml;charset=UTF-8, application/*+xml;charset=UTF-8]
+2026-02-05 12:47:07 DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing [[com.example.demo.entity.Profile@33fe0ed7, com.example.demo.entity.Profile@21a15a2e, com.example.dem (truncated)...]
+2026-02-05 12:47:07 DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2026-02-05 12:47:10 DEBUG o.s.web.servlet.DispatcherServlet - GET "/api/auth/users", parameters={}
+2026-02-05 12:47:10 DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to com.example.demo.controller.AuthController#getAllUsers()
+2026-02-05 12:47:10 DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'application/json', given [application/json, text/plain, */*] and supported [application/json, application/*+json, application/xml;charset=UTF-8, text/xml;charset=UTF-8, application/*+xml;charset=UTF-8]
+2026-02-05 12:47:10 DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing [[com.example.demo.entity.Profile@24076d6c, com.example.demo.entity.Profile@77d00753, com.example.dem (truncated)...]
+2026-02-05 12:47:10 DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2026-02-05 12:47:54 DEBUG o.s.web.servlet.DispatcherServlet - GET "/api/auth/users", parameters={}
+2026-02-05 12:47:54 DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to com.example.demo.controller.AuthController#getAllUsers()
+2026-02-05 12:47:54 DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'application/json', given [application/json, text/plain, */*] and supported [application/json, application/*+json, application/xml;charset=UTF-8, text/xml;charset=UTF-8, application/*+xml;charset=UTF-8]
+2026-02-05 12:47:54 DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing [[com.example.demo.entity.Profile@21319e4e, com.example.demo.entity.Profile@79acfd20, com.example.dem (truncated)...]
+2026-02-05 12:47:54 DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2026-02-05 12:47:58 DEBUG o.s.web.servlet.DispatcherServlet - GET "/api/auth/users", parameters={}
+2026-02-05 12:47:58 DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to com.example.demo.controller.AuthController#getAllUsers()
+2026-02-05 12:47:58 DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'application/json', given [application/json, text/plain, */*] and supported [application/json, application/*+json, application/xml;charset=UTF-8, text/xml;charset=UTF-8, application/*+xml;charset=UTF-8]
+2026-02-05 12:47:58 DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing [[com.example.demo.entity.Profile@29bb46f3, com.example.demo.entity.Profile@3e84d258, com.example.dem (truncated)...]
+2026-02-05 12:47:58 DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2026-02-05 12:49:07 DEBUG o.s.web.servlet.DispatcherServlet - GET "/api/auth/users", parameters={}
+2026-02-05 12:49:07 DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to com.example.demo.controller.AuthController#getAllUsers()
+2026-02-05 12:49:07 DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'application/json', given [application/json, text/plain, */*] and supported [application/json, application/*+json, application/xml;charset=UTF-8, text/xml;charset=UTF-8, application/*+xml;charset=UTF-8]
+2026-02-05 12:49:07 DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing [[com.example.demo.entity.Profile@2cdb1c56, com.example.demo.entity.Profile@51c74bc0, com.example.dem (truncated)...]
+2026-02-05 12:49:07 DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2026-02-05 12:49:09 DEBUG o.s.web.servlet.DispatcherServlet - GET "/api/auth/users", parameters={}
+2026-02-05 12:49:09 DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to com.example.demo.controller.AuthController#getAllUsers()
+2026-02-05 12:49:09 DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'application/json', given [application/json, text/plain, */*] and supported [application/json, application/*+json, application/xml;charset=UTF-8, text/xml;charset=UTF-8, application/*+xml;charset=UTF-8]
+2026-02-05 12:49:09 DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing [[com.example.demo.entity.Profile@604bce, com.example.demo.entity.Profile@3ce4cb51, com.example.demo. (truncated)...]
+2026-02-05 12:49:09 DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2026-02-05 12:49:18 DEBUG o.s.web.servlet.DispatcherServlet - GET "/api/auth/users", parameters={}
+2026-02-05 12:49:18 DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to com.example.demo.controller.AuthController#getAllUsers()
+2026-02-05 12:49:18 DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'application/json', given [application/json, text/plain, */*] and supported [application/json, application/*+json, application/xml;charset=UTF-8, text/xml;charset=UTF-8, application/*+xml;charset=UTF-8]
+2026-02-05 12:49:18 DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing [[com.example.demo.entity.Profile@7e218337, com.example.demo.entity.Profile@2452d661, com.example.dem (truncated)...]
+2026-02-05 12:49:18 DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2026-02-05 12:49:19 DEBUG o.s.web.servlet.DispatcherServlet - GET "/api/auth/users", parameters={}
+2026-02-05 12:49:19 DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to com.example.demo.controller.AuthController#getAllUsers()
+2026-02-05 12:49:19 DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'application/json', given [application/json, text/plain, */*] and supported [application/json, application/*+json, application/xml;charset=UTF-8, text/xml;charset=UTF-8, application/*+xml;charset=UTF-8]
+2026-02-05 12:49:19 DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing [[com.example.demo.entity.Profile@bbb26d1, com.example.demo.entity.Profile@592db4ec, com.example.demo (truncated)...]
+2026-02-05 12:49:19 DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2026-02-05 13:00:44 DEBUG o.s.web.servlet.DispatcherServlet - GET "/api/auth/users", parameters={}
+2026-02-05 13:00:44 DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to com.example.demo.controller.AuthController#getAllUsers()
+2026-02-05 13:00:44 DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'application/json', given [application/json, text/plain, */*] and supported [application/json, application/*+json, application/xml;charset=UTF-8, text/xml;charset=UTF-8, application/*+xml;charset=UTF-8]
+2026-02-05 13:00:44 DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing [[com.example.demo.entity.Profile@50fa6e61, com.example.demo.entity.Profile@58a60279, com.example.dem (truncated)...]
+2026-02-05 13:00:44 DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2026-02-05 13:00:51 DEBUG o.s.web.servlet.DispatcherServlet - GET "/api/auth/users", parameters={}
+2026-02-05 13:00:51 DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to com.example.demo.controller.AuthController#getAllUsers()
+2026-02-05 13:00:51 DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'application/json', given [application/json, text/plain, */*] and supported [application/json, application/*+json, application/xml;charset=UTF-8, text/xml;charset=UTF-8, application/*+xml;charset=UTF-8]
+2026-02-05 13:00:51 DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing [[com.example.demo.entity.Profile@61ca463c, com.example.demo.entity.Profile@427775b8, com.example.dem (truncated)...]
+2026-02-05 13:00:51 DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2026-02-05 13:00:54 DEBUG o.s.web.servlet.DispatcherServlet - GET "/api/auth/users", parameters={}
+2026-02-05 13:00:54 DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to com.example.demo.controller.AuthController#getAllUsers()
+2026-02-05 13:00:54 DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'application/json', given [application/json, text/plain, */*] and supported [application/json, application/*+json, application/xml;charset=UTF-8, text/xml;charset=UTF-8, application/*+xml;charset=UTF-8]
+2026-02-05 13:00:54 DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing [[com.example.demo.entity.Profile@72bd663c, com.example.demo.entity.Profile@191394ed, com.example.dem (truncated)...]
+2026-02-05 13:00:54 DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2026-02-05 13:01:30 DEBUG o.s.web.servlet.DispatcherServlet - GET "/api/auth/users", parameters={}
+2026-02-05 13:01:30 DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to com.example.demo.controller.AuthController#getAllUsers()
+2026-02-05 13:01:30 DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'application/json', given [application/json, text/plain, */*] and supported [application/json, application/*+json, application/xml;charset=UTF-8, text/xml;charset=UTF-8, application/*+xml;charset=UTF-8]
+2026-02-05 13:01:30 DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing [[com.example.demo.entity.Profile@18d2defd, com.example.demo.entity.Profile@432fe591, com.example.dem (truncated)...]
+2026-02-05 13:01:30 DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2026-02-05 13:01:42 DEBUG o.s.web.servlet.DispatcherServlet - GET "/api/auth/users", parameters={}
+2026-02-05 13:01:42 DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to com.example.demo.controller.AuthController#getAllUsers()
+2026-02-05 13:01:42 DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'application/json', given [application/json, text/plain, */*] and supported [application/json, application/*+json, application/xml;charset=UTF-8, text/xml;charset=UTF-8, application/*+xml;charset=UTF-8]
+2026-02-05 13:01:42 DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing [[com.example.demo.entity.Profile@4f327d9b, com.example.demo.entity.Profile@7aba3783, com.example.dem (truncated)...]
+2026-02-05 13:01:42 DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2026-02-05 13:01:44 DEBUG o.s.web.servlet.DispatcherServlet - GET "/api/auth/users", parameters={}
+2026-02-05 13:01:44 DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to com.example.demo.controller.AuthController#getAllUsers()
+2026-02-05 13:01:44 DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'application/json', given [application/json, text/plain, */*] and supported [application/json, application/*+json, application/xml;charset=UTF-8, text/xml;charset=UTF-8, application/*+xml;charset=UTF-8]
+2026-02-05 13:01:44 DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing [[com.example.demo.entity.Profile@857a471, com.example.demo.entity.Profile@159b7712, com.example.demo (truncated)...]
+2026-02-05 13:01:44 DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2026-02-05 13:02:23 DEBUG o.s.web.servlet.DispatcherServlet - GET "/api/auth/users", parameters={}
+2026-02-05 13:02:23 DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to com.example.demo.controller.AuthController#getAllUsers()
+2026-02-05 13:02:23 DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'application/json', given [application/json, text/plain, */*] and supported [application/json, application/*+json, application/xml;charset=UTF-8, text/xml;charset=UTF-8, application/*+xml;charset=UTF-8]
+2026-02-05 13:02:23 DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing [[com.example.demo.entity.Profile@5a011310, com.example.demo.entity.Profile@47a5902e, com.example.dem (truncated)...]
+2026-02-05 13:02:23 DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2026-02-05 13:02:25 DEBUG o.s.web.servlet.DispatcherServlet - GET "/api/auth/users", parameters={}
+2026-02-05 13:02:25 DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to com.example.demo.controller.AuthController#getAllUsers()
+2026-02-05 13:02:25 DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'application/json', given [application/json, text/plain, */*] and supported [application/json, application/*+json, application/xml;charset=UTF-8, text/xml;charset=UTF-8, application/*+xml;charset=UTF-8]
+2026-02-05 13:02:25 DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing [[com.example.demo.entity.Profile@7064aafb, com.example.demo.entity.Profile@53c8cb1b, com.example.dem (truncated)...]
+2026-02-05 13:02:25 DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2026-02-05 13:03:08 DEBUG o.s.web.servlet.DispatcherServlet - GET "/api/auth/users", parameters={}
+2026-02-05 13:03:08 DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to com.example.demo.controller.AuthController#getAllUsers()
+2026-02-05 13:03:08 DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'application/json', given [application/json, text/plain, */*] and supported [application/json, application/*+json, application/xml;charset=UTF-8, text/xml;charset=UTF-8, application/*+xml;charset=UTF-8]
+2026-02-05 13:03:08 DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing [[com.example.demo.entity.Profile@11784115, com.example.demo.entity.Profile@3d19f338, com.example.dem (truncated)...]
+2026-02-05 13:03:08 DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2026-02-05 13:04:22 DEBUG o.s.web.servlet.DispatcherServlet - GET "/api/auth/users", parameters={}
+2026-02-05 13:04:22 DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to com.example.demo.controller.AuthController#getAllUsers()
+2026-02-05 13:04:22 DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'application/json', given [application/json, text/plain, */*] and supported [application/json, application/*+json, application/xml;charset=UTF-8, text/xml;charset=UTF-8, application/*+xml;charset=UTF-8]
+2026-02-05 13:04:22 DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing [[com.example.demo.entity.Profile@6878f764, com.example.demo.entity.Profile@5fd353b5, com.example.dem (truncated)...]
+2026-02-05 13:04:22 DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2026-02-05 13:08:12 DEBUG o.s.web.servlet.DispatcherServlet - GET "/api/auth/users", parameters={}
+2026-02-05 13:08:12 DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to com.example.demo.controller.AuthController#getAllUsers()
+2026-02-05 13:08:12 DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'application/json', given [application/json, text/plain, */*] and supported [application/json, application/*+json, application/xml;charset=UTF-8, text/xml;charset=UTF-8, application/*+xml;charset=UTF-8]
+2026-02-05 13:08:12 DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing [[com.example.demo.entity.Profile@22b22e15, com.example.demo.entity.Profile@6d06bac8, com.example.dem (truncated)...]
+2026-02-05 13:08:12 DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2026-02-05 13:11:19 DEBUG o.s.web.servlet.DispatcherServlet - GET "/api/auth/users", parameters={}
+2026-02-05 13:11:19 DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to com.example.demo.controller.AuthController#getAllUsers()
+2026-02-05 13:11:19 DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'application/json', given [application/json, text/plain, */*] and supported [application/json, application/*+json, application/xml;charset=UTF-8, text/xml;charset=UTF-8, application/*+xml;charset=UTF-8]
+2026-02-05 13:11:19 DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing [[com.example.demo.entity.Profile@568a2342, com.example.demo.entity.Profile@7b87824a, com.example.dem (truncated)...]
+2026-02-05 13:11:19 DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2026-02-05 13:11:21 DEBUG o.s.web.servlet.DispatcherServlet - GET "/api/auth/users", parameters={}
+2026-02-05 13:11:21 DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to com.example.demo.controller.AuthController#getAllUsers()
+2026-02-05 13:11:21 DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'application/json', given [application/json, text/plain, */*] and supported [application/json, application/*+json, application/xml;charset=UTF-8, text/xml;charset=UTF-8, application/*+xml;charset=UTF-8]
+2026-02-05 13:11:21 DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing [[com.example.demo.entity.Profile@2a9fe3d5, com.example.demo.entity.Profile@7fd9d0e, com.example.demo (truncated)...]
+2026-02-05 13:11:21 DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2026-02-05 13:11:23 DEBUG o.s.web.servlet.DispatcherServlet - GET "/api/auth/users", parameters={}
+2026-02-05 13:11:23 DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to com.example.demo.controller.AuthController#getAllUsers()
+2026-02-05 13:11:23 DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'application/json', given [application/json, text/plain, */*] and supported [application/json, application/*+json, application/xml;charset=UTF-8, text/xml;charset=UTF-8, application/*+xml;charset=UTF-8]
+2026-02-05 13:11:23 DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing [[com.example.demo.entity.Profile@3490bc3f, com.example.demo.entity.Profile@53d42e5d, com.example.dem (truncated)...]
+2026-02-05 13:11:23 DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2026-02-05 13:14:33 DEBUG o.s.web.servlet.DispatcherServlet - GET "/api/auth/users", parameters={}
+2026-02-05 13:14:33 DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to com.example.demo.controller.AuthController#getAllUsers()
+2026-02-05 13:14:33 DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'application/json', given [application/json, text/plain, */*] and supported [application/json, application/*+json, application/xml;charset=UTF-8, text/xml;charset=UTF-8, application/*+xml;charset=UTF-8]
+2026-02-05 13:14:33 DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing [[com.example.demo.entity.Profile@4321113d, com.example.demo.entity.Profile@122214, com.example.demo. (truncated)...]
+2026-02-05 13:14:33 DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2026-02-05 13:14:39 DEBUG o.s.web.servlet.DispatcherServlet - GET "/api/auth/users", parameters={}
+2026-02-05 13:14:39 DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to com.example.demo.controller.AuthController#getAllUsers()
+2026-02-05 13:14:39 DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'application/json', given [application/json, text/plain, */*] and supported [application/json, application/*+json, application/xml;charset=UTF-8, text/xml;charset=UTF-8, application/*+xml;charset=UTF-8]
+2026-02-05 13:14:39 DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing [[com.example.demo.entity.Profile@577eda8a, com.example.demo.entity.Profile@1fe8278f, com.example.dem (truncated)...]
+2026-02-05 13:14:39 DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2026-02-05 13:14:47 DEBUG o.s.web.servlet.DispatcherServlet - GET "/api/auth/users", parameters={}
+2026-02-05 13:14:47 DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to com.example.demo.controller.AuthController#getAllUsers()
+2026-02-05 13:14:47 DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'application/json', given [application/json, text/plain, */*] and supported [application/json, application/*+json, application/xml;charset=UTF-8, text/xml;charset=UTF-8, application/*+xml;charset=UTF-8]
+2026-02-05 13:14:47 DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing [[com.example.demo.entity.Profile@230a6629, com.example.demo.entity.Profile@4bb3bd29, com.example.dem (truncated)...]
+2026-02-05 13:14:47 DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2026-02-05 13:32:42 DEBUG o.s.web.servlet.DispatcherServlet - GET "/api/auth/users", parameters={}
+2026-02-05 13:32:42 DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to com.example.demo.controller.AuthController#getAllUsers()
+2026-02-05 13:32:42 DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'application/json', given [application/json, text/plain, */*] and supported [application/json, application/*+json, application/xml;charset=UTF-8, text/xml;charset=UTF-8, application/*+xml;charset=UTF-8]
+2026-02-05 13:32:42 DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing [[com.example.demo.entity.Profile@321d6c11, com.example.demo.entity.Profile@5fc1a7d2, com.example.dem (truncated)...]
+2026-02-05 13:32:42 DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2026-02-05 19:11:17 INFO  o.s.b.a.SpringApplicationAdminMXBeanRegistrar$SpringApplicationAdmin - Application shutdown requested.
+2026-02-05 19:11:17 INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-02-05 19:11:17 INFO  o.a.coyote.http11.Http11NioProtocol - Pausing ProtocolHandler ["http-nio-8081"]
+2026-02-05 19:11:17 INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-02-05 19:11:17 INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-02-05 19:11:17 INFO  o.a.coyote.http11.Http11NioProtocol - Pausing ProtocolHandler ["http-nio-8082"]
+2026-02-05 19:11:17 INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-02-05 19:11:17 INFO  o.a.coyote.http11.Http11NioProtocol - Stopping ProtocolHandler ["http-nio-8082"]
+2026-02-05 19:11:17 INFO  o.a.catalina.core.StandardService - Stopping service [Tomcat]
+2026-02-05 19:11:17 INFO  o.a.coyote.http11.Http11NioProtocol - Stopping ProtocolHandler ["http-nio-8081"]
+2026-02-05 19:11:17 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-02-05 19:11:17 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-02-05 19:11:17 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.

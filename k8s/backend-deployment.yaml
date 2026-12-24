@@ -1,0 +1,51 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: rsform-api-deployment
+  namespace: dev
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: rsform-api
+  template:
+    metadata:
+      labels:
+        app: rsform-api
+    spec:
+      containers:
+        - name: rsform-api
+          image: rsform-api:v3
+          imagePullPolicy: IfNotPresent
+          ports:
+            - name: http
+              containerPort: 8081
+              protocol: TCP
+            - name: management
+              containerPort: 8082
+              protocol: TCP
+
+          envFrom:
+            - configMapRef:
+                name: rsform-api-config
+            - secretRef:
+                name: rsform-app-secret
+            - secretRef:
+                name: rsform-mail-secret
+
+          resources:
+            requests:
+              memory: 512Mi
+              cpu: 250m
+            limits:
+              memory: 1Gi
+              cpu: "1"
+
+          volumeMounts:
+            - name: upload-storage
+              mountPath: /app/uploads
+
+      volumes:
+        - name: upload-storage
+          persistentVolumeClaim:
+            claimName: rsform-uploads-pvc
