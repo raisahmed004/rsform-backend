@@ -9,22 +9,23 @@ pipeline {
     stages {
         stage('Checkout') {
             steps {
-                git branch: 'main', url: 'https://github.com/raisahmed004/rsform-backend.git'
+                git branch: 'main',
+                    credentialsId: 'github-creds',
+                    url: 'https://github.com/raisahmed004/rsform-backend.git'
             }
         }
 
-        sstage('Build') {
-    steps {
-        sh 'chmod +x ./mvnw && ./mvnw clean package -DskipTests'
-    }
-}
+        stage('Build') {
+            steps {
+                sh 'chmod +x ./mvnw && ./mvnw clean package -DskipTests'
+            }
+        }
 
         stage('Test') {
             steps {
-                sh 'mvn test'
+                sh './mvnw test'
             }
         }
-   
 
         stage('Docker Build') {
             steps {
