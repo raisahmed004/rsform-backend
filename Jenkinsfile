@@ -24,6 +24,11 @@ pipeline {
                 sh 'mvn test'
             }
         }
+        stage('Build') {
+  steps {
+    sh 'chmod +x ./mvnw && ./mvnw clean package -DskipTests'
+  }
+}
 
         stage('Docker Build') {
             steps {
