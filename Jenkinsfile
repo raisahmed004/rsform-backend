@@ -21,13 +21,12 @@ pipeline {
             }
         }
 
-       stage('Test') {
-    steps {
-        echo "Skipping DB-dependent contextLoads test in Jenkins container"
-        // Baad mein H2 in-memory DB ya Testcontainers add karne ke baad enable karenge
-        // sh './mvnw test'
-    }
-}
+        stage('Test') {
+            steps {
+                echo "Skipping DB-dependent contextLoads test until H2/test profile is configured"
+                // sh './mvnw test'
+            }
+        }
 
         stage('Docker Build') {
             steps {
@@ -37,11 +36,14 @@ pipeline {
 
         stage('Docker Push') {
             steps {
-                echo "Ready to push ${IMAGE_NAME}:${IMAGE_TAG} (Jenkins credentials add karne ke baad uncomment karenge)"
-                // withCredentials([usernamePassword(credentialsId: 'dockerhub-creds', usernameVariable: 'DOCKER_USER', passwordVariable: 'DOCKER_PASS')]) {
-                //     sh 'echo "$DOCKER_PASS" | docker login -u "$DOCKER_USER" --password-stdin'
-                //     sh "docker push ${IMAGE_NAME}:${IMAGE_TAG}"
-                // }
+                withCredentials([usernamePassword(
+                    credentialsId: 'dockerhub-creds',
+                    usernameVariable: 'DOCKER_USER',
+                    passwordVariable: 'DOCKER_PASS'
+                )]) {
+                    sh 'echo "$DOCKER_PASS" | docker login -u "$DOCKER_USER" --password-stdin'
+                    sh "docker push ${IMAGE_NAME}:${IMAGE_TAG}"
+                }
             }
         }
 
@@ -55,7 +57,7 @@ pipeline {
 
     post {
         success {
-            echo "Pipeline successful! Image built: ${IMAGE_NAME}:${IMAGE_TAG}"
+            echo "Pipeline successful! Image pushed: ${IMAGE_NAME}:${IMAGE_TAG}"
         }
         failure {
             echo "Pipeline failed! Console logs check karo."
