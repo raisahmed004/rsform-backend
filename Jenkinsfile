@@ -13,11 +13,11 @@ pipeline {
             }
         }
 
-        stage('Build') {
-            steps {
-                sh 'chmod +x ./mvnw clean package -DskipTests'
-            }
-        }
+        sstage('Build') {
+    steps {
+        sh 'chmod +x ./mvnw && ./mvnw clean package -DskipTests'
+    }
+}
 
         stage('Test') {
             steps {
