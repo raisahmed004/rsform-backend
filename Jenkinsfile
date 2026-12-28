@@ -47,14 +47,15 @@ pipeline {
             }
         }
 
-       stage('Deploy') {
-    steps {
-        withCredentials([file(credentialsId: 'kubeconfig-creds', variable: 'KUBECONFIG')]) {
-            sh "kubectl set image deployment/rsform-api-deployment rsform-api=${IMAGE_NAME}:${IMAGE_TAG} -n dev"
-            sh "kubectl rollout status deployment/rsform-api-deployment -n dev --timeout=180s"
+        stage('Deploy') {
+            steps {
+                withCredentials([file(credentialsId: 'kubeconfig-creds', variable: 'KUBECONFIG')]) {
+                    sh "kubectl set image deployment/rsform-api-deployment rsform-api=${IMAGE_NAME}:${IMAGE_TAG} -n dev"
+                    sh "kubectl rollout status deployment/rsform-api-deployment -n dev --timeout=180s"
+                }
+            }
         }
     }
-}
 
     post {
         success {
