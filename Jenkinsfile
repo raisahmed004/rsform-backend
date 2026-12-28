@@ -47,13 +47,14 @@ pipeline {
             }
         }
 
-        stage('Deploy') {
-            steps {
-                echo "Safe mode: Running Kubernetes app/DB ko abhi touch nahi kar rahe."
-                // sh "kubectl set image deployment/rsform-api rsform-api=${IMAGE_NAME}:${IMAGE_TAG} -n dev"
-            }
+       stage('Deploy') {
+    steps {
+        withCredentials([file(credentialsId: 'kubeconfig-creds', variable: 'KUBECONFIG')]) {
+            sh "kubectl set image deployment/rsform-api-deployment rsform-api=${IMAGE_NAME}:${IMAGE_TAG} -n dev"
+            sh "kubectl rollout status deployment/rsform-api-deployment -n dev --timeout=180s"
         }
     }
+}
 
     post {
         success {
